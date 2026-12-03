@@ -1,0 +1,39 @@
+:root { color-scheme: dark; }
+html { scroll-behavior: smooth; scroll-padding-top: 110px; }
+body { margin: 0; background: #030408; }
+section { scroll-margin-top: 100px; }
+a, button { -webkit-tap-highlight-color: transparent; }
+button { cursor: pointer; }
+a:focus-visible, button:focus-visible, [tabindex]:focus-visible { outline: 3px solid #a5b4fc; outline-offset: 5px; }
+.skip-link { position: fixed; top: -100px; left: 16px; z-index: 10001; background: #fff; color: #030408; padding: 12px 18px; border-radius: 8px; }
+.skip-link:focus { top: 16px; }
+section p, section li { font-size: 1rem; line-height: 1.75; }
+section p[class*="text-white/4"], section p[class*="text-white/5"] { color: #aeb1c2; }
+#skills span, #contact a span { font-size: .875rem; }
+#root > nav { background: rgba(3,4,8,.92); backdrop-filter: blur(20px); }
+#root > nav > div:first-child { max-width: 1500px; }
+#root > nav > div:first-child > div:nth-child(2) a { font-size: .75rem; letter-spacing: .07em; }
+#root > nav > div:first-child > div:nth-child(2) { gap: 20px; }
+#root > nav > div:first-child > div:nth-child(2) > a { margin-left: 0; }
+@media (max-width: 1199px) {
+  #root > nav > div:first-child > div:nth-child(2),
+  #root > nav > div:first-child > div:nth-child(3) { display: none; }
+  #root > nav > div:first-child > div:nth-child(4) { display: flex; }
+  #root > nav > div:nth-child(2) { display: block; overflow: hidden; max-height: 0; }
+  #root > nav > div:nth-child(2)[class*="max-h-[500px]"] { max-height: calc(100dvh - 76px); overflow-y: auto; }
+}
+@media (min-width: 1200px) {
+  #root > nav > div:first-child > div:nth-child(2) { display: flex; }
+  #root > nav > div:first-child > div:nth-child(3) { display: block; }
+  #root > nav > div:first-child > div:nth-child(4), #root > nav > div:nth-child(2) { display: none; }
+}
+@media (max-width: 480px) {
+  #home h1 { font-size: clamp(2rem, 9.6vw, 3rem) !important; }
+  #home h1 + div p { font-size: 1rem; letter-spacing: .08em; }
+  #home > div.relative { padding-top: 120px; padding-bottom: 80px; }
+  #certifications h3 { overflow-wrap: anywhere; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
+}

@@ -1,0 +1,75 @@
+CHARANI BEEMANAPALLY
+USA | +1 (518)621-8992 | charani@myworkgmail.com | linkedin.com/in/charani-b-32b0b7304 | applywizz-charanibeemanpally-32028.vercel.app
+
+SUMMARY
+Network Engineer with 4+ years of combined experience in enterprise networking, cloud infrastructure, and IT systems administration, specializing in routing and switching, network security, hybrid cloud connectivity, and infrastructure modernization. Proficient in Cisco, Juniper, BGP, OSPF, SD-WAN, VXLAN, EVPN, and enterprise firewalls. Experienced in managing 100+ network devices, maintaining 99.9% availability, and reducing troubleshooting time by 20% through proactive monitoring and root cause analysis. Skilled in Python, Ansible, Terraform, AWS, Azure, configuration management, capacity planning, and network performance optimization. Adept at collaborating with cross-functional teams to deliver secure, scalable, and highly available enterprise network solutions.
+
+TECHNICAL SKILLS
+Routing & Switching: BGP, OSPF, EIGRP, HSRP, VRRP, EtherChannel/LACP, MPLS, QoS, VRF, TCP/IP, IPv4/IPv6, LAN/WAN, VLANs, Subnetting, STP/RSTP, High Availability, IP Addressing.
+Network Infrastructure: Cisco Catalyst 3650/9300/9350, Cisco Nexus 5K/7K/9K, Cisco IOS, Juniper MX/QFX, Cisco Meraki, SD-WAN, Wireless Networking, VXLAN, EVPN, DNS, DHCP, Fabric-Based Networking.
+Network Security: Palo Alto, Cisco ASA, Fortinet FortiGate, Cisco ISE, AAA/RADIUS, NAC, ACLs, NAT/PAT, VPN, Network Segmentation, Secure Remote Access, Vulnerability Remediation, Firewall Policy Management.
+Cloud & Hybrid Networking: Microsoft Azure, AWS, AWS VPC, EC2, Azure VMs, Azure Load Balancer, AWS ELB, Azure Monitor, AWS CloudWatch, Hybrid Cloud Connectivity, Network Load Balancing.
+Network Automation & IaC: Python, Ansible, Terraform, PowerShell, REST APIs, Robot Framework, Infrastructure as Code (IaC), Configuration Management, Configuration Standardization, Automated Compliance Checks.
+Monitoring & Troubleshooting: SolarWinds, Wireshark, tcpdump, Cisco/Juniper CLI, SNMP, SSH, Packet Capture, Traffic Analysis, Log Analysis, Root Cause Analysis, Capacity Planning, Performance Optimization.
+Systems & Identity Administration: Windows Server 2019, Linux/Unix, Active Directory, Microsoft Entra ID, Group Policy, Intune, SCCM/MECM, IAM, RBAC, MFA, SSO, PIM, Patch Management, Conditional Access.
+IT Operations & Business Skills: ServiceNow, TeamDynamix, Git, GitHub, Jira, Incident Management, Change Management, Technical Documentation, Vendor Coordination, Production Support, SLA Management, Infrastructure Maintenance, Cross-functional Collaboration, Process Improvement.
+
+PROFESSIONAL EXPERIENCE 
+L3Harris Technologies | USA
+Network Engineer										           Feb 2026 – Present
+•	Directed network performance optimization across 100+ enterprise devices using SolarWinds, proactive monitoring, configuration standardization, and capacity planning, maintaining 99.9% infrastructure availability and strengthening operational reliability.
+•	Enhanced high-availability network infrastructure by optimizing BGP, OSPF, VRF, HSRP, and VRRP configurations, reducing network convergence time by 25% and improving enterprise network resilience.
+•	Automated network configuration management, device health checks, and compliance verification using Python, Ansible, and Terraform, reducing manual administrative effort by 35% while improving configuration consistency.
+•	Orchestrated critical network incident resolution across infrastructure and security teams, reducing MTTR by 20% through structured root cause analysis, incident escalation, and production support.
+•	Strengthened enterprise network security by reviewing 50+ firewall and ACL policies across Fortinet and Palo Alto platforms, supporting Cisco ISE, AAA/RADIUS, and identity-based network access controls.
+•	Coordinated network infrastructure modernization across 20+ Cisco and Juniper devices, supporting VXLAN/EVPN architectures, hardware upgrades, configuration changes, and rollback strategies to maintain service continuity.
+
+Vaspire Technology Inc. | USA
+Network Engineer										          Jul 2025 – Dec 2025
+•	Implemented standardized network configurations across 30+ Cisco devices, configuring VLANs, trunking, STP, EtherChannel, LACP, and switch stacking to strengthen enterprise network connectivity and redundancy.
+•	Optimized hybrid cloud connectivity across AWS and Microsoft Azure using SD-WAN, cloud load balancing, and QoS, reducing network latency by 15% and improving application accessibility.
+•	Resolved 60+ network incidents using SolarWinds, Wireshark, tcpdump, and Cisco CLI, performing network performance analysis, packet capture, and connectivity troubleshooting within established service-level agreements.
+•	Executed 15+ infrastructure upgrades and firewall configuration changes, supporting Cisco Meraki wireless networking through structured change control and network maintenance procedures to minimize service interruptions.
+
+
+
+
+HCLTech | India
+Network Administrator										         Jan 2022 – Dec 2023
+•	Administered 80+ enterprise network devices, including Cisco switches, routers, and firewalls, supporting EIGRP, MPLS, and LAN/WAN connectivity through infrastructure lifecycle support and configuration management.
+•	Configured VLANs, IP addressing, subnetting, DHCP, DNS, NAT/PAT, VRF, and QoS policies across 15+ network segments, supporting enterprise network services and secure application connectivity.
+•	Established SNMP-based network monitoring using SolarWinds and centralized logging, reducing recurring network incidents by 20% through proactive monitoring, performance management, and systematic root cause identification.
+•	Maintained Windows Server and Active Directory environments supporting 300+ enterprise users, managing Group Policy, security permissions, and user provisioning to strengthen enterprise identity administration.
+•	Streamlined infrastructure administration using PowerShell scripts, standardized troubleshooting procedures, and technical documentation, saving approximately 5 hours weekly through operational process automation and improved administrative efficiency.
+
+Sysnet Global Technologies | India
+L1 Desktop Support Engineer									       May 2020 – Nov 2021
+•	Diagnosed 120+ monthly support tickets involving hardware, software, wireless networking, and connectivity issues, maintaining 95% SLA compliance through systematic troubleshooting and end-user technical support.
+•	Supported Active Directory administration and workstation configurations for 200+ users, resolving authentication issues, password resets, and application access requests while maintaining organizational security standards.
+•	Facilitated endpoint maintenance across 100+ workstations through operating system updates, software installations, patch deployment, and hardware validation to strengthen workstation reliability and operational security.
+
+PROJECTS
+Network Infrastructure Test Automation Framework
+•	Developed 45+ automated test cases using Python and Robot Framework to validate routing, VLANs, DNS, DHCP, and network connectivity, reducing manual regression testing effort by 30%.
+•	Engineered C/C++ utilities to simulate network device responses and message-handling scenarios, increasing test coverage by 24% and strengthening functional validation of network communication workflows.
+•	Validated REST API responses, configuration changes, and failure-recovery scenarios across 6 regression cycles, identifying 18 defects before production deployment through network integration and regression testing.
+
+Endpoint Compliance and Software Deployment Optimization
+•	Enforced endpoint compliance policies using Microsoft Intune, Azure AD groups, device enrollment, and Conditional Access across 350+ endpoints, improving compliance rates from 88% to 96%.
+•	Accelerated software deployment through SCCM/MECM and Azure-based assignments, reducing manual deployment effort by 31% and failed installations by 22% through centralized endpoint management and automation.
+•	Consolidated ServiceNow and Intune reporting, Azure AD sign-in logs, and Windows diagnostics, reducing recurring support tickets by 19% through proactive troubleshooting and operational process improvement.
+
+EDUCATION
+Master of Science in Electrical and Computer Engineering						         Jan 2024 – Dec 2025
+University at Albany - State University of New York | USA
+
+Bachelor of Technology in Electronics and Communications Engineering				       Jun 2019 – May 2022
+Vardhaman College of Engineering | India
+
+CERTIFICATIONS
+•	Cisco Certified Network Associate (CCNA) - Cisco
+•	MD-102: Endpoint Administrator Specialization - Coursera
+•	Network Automation Engineering Fundamentals Specialization - Coursera
+•	Google IT Automation with Python Professional Certificate - Coursera
+•	Real-Time Embedded Systems Specialization - Coursera
+•	Introduction to Embedded Systems Software and Development Environments - Coursera
